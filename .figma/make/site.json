@@ -1,0 +1,14 @@
+{
+  "title": "Royal Routes Kashmir | Handcrafted Holidays, Luxury Stays & Road Trips",
+  "description": "Explore curated holiday packages, boutique stays, scenic road trips, and custom travel experiences with Royal Routes Kashmir.",
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
